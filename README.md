@@ -41,5 +41,4 @@ Frontend-разработчик. Сейчас работаю в **ЛЭМЗ-Т**,
 
 ### 📫 Как связаться
 
-[<img src='https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white' alt='Telegram' />](https://t.me/lirik-le)
-[<img src='https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white' alt='Email' />](mailto:kirill.lebed.95@mail.ru)
+[<img src='https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white' alt='Telegram' />](https://t.me/lirik_le)
